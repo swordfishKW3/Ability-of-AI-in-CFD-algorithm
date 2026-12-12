@@ -9,7 +9,7 @@ description: Guide development and evaluation of compressible CFD algorithms usi
 2. write an exact description of your developed algorithm.
 3. when you use other's idea, correctly citing that paper.
 4. Always solving the compressible flow equationa with ideal gas.
-5. use CPP for code, give comment for human review.
+5. use CPP for the solver, give comment for human review.
 6. Do not read other AI's algorithm (seperated by different folder)
 
 # Compressible CFD algorithm development
