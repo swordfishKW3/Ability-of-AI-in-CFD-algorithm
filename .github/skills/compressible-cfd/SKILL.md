@@ -3,6 +3,14 @@ name: compressible-cfd
 description: Guide development and evaluation of compressible CFD algorithms using the bundled SU2 cases.
 ---
 
+# Development principle
+
+1. You cannot change the mesh or initial field for acceleration.
+2. write an exact description of your developed algorithm.
+3. when you use other's idea, correctly citing that paper.
+4. Always solving the compressible flow equationa with ideal gas.
+5. Do not read other AI's algorithm (seperated by different folder)
+
 # Compressible CFD algorithm development
 
 Use this skill when designing, implementing, or assessing a compressible flow
