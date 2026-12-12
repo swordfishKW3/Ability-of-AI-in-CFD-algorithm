@@ -1,5 +1,6 @@
 # Ability-of-AI-in-CFD-algorithm
 purely AI designed, CFD algorithm
+I would like to test AI's self-developing ability in CFD algorithm. How fast can their algorithm be in standard compressible flow test cases?
 
 ## Compressible CFD cases
 
