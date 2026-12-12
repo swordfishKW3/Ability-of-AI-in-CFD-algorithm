@@ -1,0 +1,132 @@
+{
+  "core": 0,
+  "version": "SU2 8.6.0",
+  "cases": {
+    "wedge": {
+      "sha256": {
+        "inv_wedge_HLLC.cfg": "f12f57970448b48d30f88e3661c54525e15634cfe7b93f43c5972e35f143efbe",
+        "mesh_wedge_inv.su2": "d57e2c25db68c3d107411c456bd91106848f657418023ce98cad3a9812210ccf"
+      },
+      "runs": [
+        {
+          "process_cpu_s": 0.5610689999999998,
+          "wall_s": 0.5634545230000185,
+          "updates": 66,
+          "last_log_rho": -13.12914725,
+          "CD": 0.043953,
+          "CL": -0.249527
+        },
+        {
+          "process_cpu_s": 0.5539290000000001,
+          "wall_s": 0.5553869029999987,
+          "updates": 66,
+          "last_log_rho": -13.12914725,
+          "CD": 0.043953,
+          "CL": -0.249527
+        },
+        {
+          "process_cpu_s": 0.5630540000000002,
+          "wall_s": 0.5664917920000789,
+          "updates": 66,
+          "last_log_rho": -13.12914725,
+          "CD": 0.043953,
+          "CL": -0.249527
+        }
+      ]
+    },
+    "naca0012": {
+      "sha256": {
+        "inv_NACA0012.cfg": "ef5ae43fb9249202d09c8c07057bf9b3a3f87978dcd1190ea081d00ba90f8943",
+        "mesh_NACA0012_inv.su2": "9094b51c2628d3bb4c865d774b2308dbb59a213ad19c007cfcd7d57e7aaeebeb"
+      },
+      "runs": [
+        {
+          "process_cpu_s": 4.180868,
+          "wall_s": 4.1978160639998805,
+          "updates": 248,
+          "last_log_rho": -12.01348656,
+          "CD": 0.021481,
+          "CL": 0.328486
+        },
+        {
+          "process_cpu_s": 4.2108669999999995,
+          "wall_s": 4.215863374000037,
+          "updates": 248,
+          "last_log_rho": -12.01348656,
+          "CD": 0.021481,
+          "CL": 0.328486
+        },
+        {
+          "process_cpu_s": 4.166150999999999,
+          "wall_s": 4.170913192999933,
+          "updates": 248,
+          "last_log_rho": -12.01348656,
+          "CD": 0.021481,
+          "CL": 0.328486
+        }
+      ]
+    },
+    "flatplate": {
+      "sha256": {
+        "lam_flatplate.cfg": "fbcaface793063f3271fd7cebdc0bfef10b2d9f03e61a4e6b9b83992359a8d11",
+        "mesh_flatplate_65x65.su2": "69975ba91eabff9c7101575b9162907e578c063c59e100295f77975cb59108f5"
+      },
+      "runs": [
+        {
+          "process_cpu_s": 1.8304389999999984,
+          "wall_s": 1.8318778120001298,
+          "updates": 193,
+          "last_log_rho": -12.00206175,
+          "CD": 0.001084
+        },
+        {
+          "process_cpu_s": 1.8288810000000026,
+          "wall_s": 1.8315937550000854,
+          "updates": 193,
+          "last_log_rho": -12.00206175,
+          "CD": 0.001084
+        },
+        {
+          "process_cpu_s": 1.829746,
+          "wall_s": 1.832652478,
+          "updates": 193,
+          "last_log_rho": -12.00206175,
+          "CD": 0.001084
+        }
+      ]
+    },
+    "rae2822": {
+      "sha256": {
+        "turb_SA_RAE2822.cfg": "f357a4681d127c777ec97f46a265c463f876e4a2edd0e74d1f1bfcfd553f9b37",
+        "mesh_RAE2822_turb.su2": "60fc63b5cab8eb1aeb3a3fe661a0f0c6a210fadb907f031f02efdb054883f11f"
+      },
+      "runs": [
+        {
+          "process_cpu_s": 13.968783000000006,
+          "wall_s": 13.975807978000148,
+          "updates": 204,
+          "last_log_rho": -8.00739381,
+          "CD": 0.01349,
+          "CL": 0.72478
+        },
+        {
+          "process_cpu_s": 13.513582999999997,
+          "wall_s": 13.523317400999986,
+          "updates": 204,
+          "last_log_rho": -8.00739381,
+          "CD": 0.01349,
+          "CL": 0.72478
+        },
+        {
+          "process_cpu_s": 13.946321999999995,
+          "wall_s": 13.951868033999972,
+          "updates": 204,
+          "last_log_rho": -8.00739381,
+          "CD": 0.01349,
+          "CL": 0.72478
+        }
+      ]
+    }
+  },
+  "executable_sha256": "118b4262d2295d4975e0c51d69938179ec4f277cdfd1564a1c1200c916b59497"
+}
